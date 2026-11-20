@@ -1,7 +1,7 @@
 @font-face{font-family:Inter;src:url('assets/fonts/Inter.woff2') format('woff2');font-weight:100 900;font-display:swap}@font-face{font-family:'Instrument Serif';src:url('assets/fonts/InstrumentSerif.woff2') format('woff2');font-weight:400;font-display:swap}
 :root{
  color-scheme:light;
- --bg:#FBF9F4;
+ --bg:#FFFFFF;
  --text:#171F2E;
  --secondary:#435064;
  --panel:#F0F3F8;
