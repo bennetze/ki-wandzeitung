@@ -88,3 +88,13 @@ Die folgenden Quellen wurden am 25.11.2026 geprüft. Plakat- und Webtexte verwen
 ### Foto auf dem Roboterblatt
 
 - Valkyrie (R5), NASA / Bill Stafford, James Blair, Regan Geeseman, 12.12.2013. In der Webfassung proportional verkleinert und als WebP gespeichert. [Original und Bildnachweis](https://commons.wikimedia.org/wiki/File:Valkyrie-robot-3.jpg), [NASA-Nutzungsrichtlinien](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+
+## Ergänzungen nach dem vollständigen Faktencheck vom 25.11.2026
+
+- Geschichte: [Turing, Originalscan von 1950](https://www.cs.toronto.edu/~frank/csc2501/Readings/R1_Turing/Turing-1950.pdf), [Dartmouth, Sommerprojekt 1956](https://ai.dartmouth.edu/our-story) und [Vaswani u. a., Transformer-Originalarbeit](https://arxiv.org/abs/1706.03762). Die Jahresangaben der Chronik beziehen sich auf ausgewählte Meilensteine.
+- Lernen: [TensorFlow, Daten, Fehlerfunktion und Test am Ziffernbeispiel](https://www.tensorflow.org/tutorials/quickstart/beginner), [Google, Backpropagation und Gradienten](https://developers.google.com/machine-learning/crash-course/neural-networks/backpropagation). Die Zeichnungen und Balken veranschaulichen das Prinzip.
+- Chancen und Risiken: [Bastani u. a., Feldexperiment im Schulmathematikunterricht](https://hamsabastani.github.io/education_llm.pdf). Das Experiment unterscheidet unterstützte Übung und späteres Lösen ohne KI. Wasserbedarf hängt unter anderem vom Kühlsystem und der Stromerzeugung ab. [IEA, Energy and AI](https://www.iea.org/reports/energy-and-ai)
+- Halluzinationen: [NASA, Lunar Thermal Analysis Guidebook, Abb. 3.2-2](https://ntrs.nasa.gov/api/citations/20210010030/downloads/HLS-UG-001%20Lunar%20Thermal%20Analysis%20Guidebook%20Baseline_STI.pdf). Der mittlere Sonnentag am selben Ort auf dem Mond beträgt rund 29,5 Erdtage. Der Mondatlas im Beispiel ist erfunden.
+- Roboter: [BMW Group, Versuch 2024](https://newsroom.bmwgroup.com/americas/successful-test-of-humanoid-robots-at-bmw-group-plant-spartanburg), [BMW Group, Rückblick auf den Produktionspilot 2025](https://www.bmwgroup.com/de/news/allgemein/2026/humanoide-roboter-in-leipzig.html), [NASA, Identifikation und Bildnachweis Valkyrie](https://www.nasa.gov/technology/r5/).
+- Auswirkungen: [IEA, AI and climate change](https://www.iea.org/reports/energy-and-ai/ai-and-climate-change). Die Emissionsaussage bezieht sich auf die Erzeugung des benötigten Stroms.
+- Zukunft: [OpenAI, Demonstration eines Browser-Agenten und seine Grenzen](https://openai.com/index/introducing-chatgpt-agent/) und [Kestin u. a., Hochschul-Tutorstudie](https://pubmed.ncbi.nlm.nih.gov/40537565/).
