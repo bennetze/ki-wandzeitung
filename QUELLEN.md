@@ -1,8 +1,8 @@
 # Quellen und Einordnung
 
-Stand: 11. November 2026. Ergänzung zur Wandzeitung für Klassen 9–12.
+Stand: 25. November 2026. Ergänzung zur Wandzeitung für Klassen 9–12.
 
-Plakat und Begleittexte wurden am 11.11.2026 fachlich geprüft und präzisiert. Historische Stationen sind eine Auswahl bis 2022, kein vollständiger Überblick bis zum Prüfdatum. Zusätzliche Alltags- und Unterrichtsszenarien sind eigens formulierte Beispiele, keine Studienergebnisse. Zukunftsszenarien sind ausdrücklich Möglichkeiten. Handschrift, Modellantwort und Balken sind schematisch, kein ausgeführtes KI-Modell.
+Plakat und Begleittexte wurden am 11. und 25. November 2026 fachlich geprüft und präzisiert. Historische Stationen sind eine Auswahl bis 2022, kein vollständiger Überblick bis zum Prüfdatum. Zusätzliche Alltags- und Unterrichtsszenarien sind eigens formulierte Beispiele, keine Studienergebnisse. Zukunftsszenarien sind ausdrücklich Möglichkeiten. Handschrift, Modellantwort und Balken sind schematisch, kein ausgeführtes KI-Modell.
 
 ## Vertiefungen
 
@@ -31,7 +31,7 @@ Plakat und Begleittexte wurden am 11.11.2026 fachlich geprüft und präzisiert. 
 - 1950: [Turing-Test](https://academic.oup.com/mind/article/LIX/236/433/986238)
 - 1956: [Dartmouth](https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html)
 - 1957: [Perzeptron](https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/a/27637/files/2016/03/rosenblatt-1957.pdf)
-- 1965 / 66: [Wissen & Sprache](https://www.computerhistory.org/timeline/ai-robotics/)
+- 1965 / 66: [DENDRAL, Projektbeginn der Stanford-Kooperation 1965](https://ijcai.org/proceedings/1977/231) und [ELIZA, Veröffentlichung 1966](https://courses.cs.umbc.edu/undergraduate/CMSC331/resources/papers/eliza.january1966.html).
 - 1970er: [Erster KI-Winter](https://www.ibm.com/think/topics/history-of-artificial-intelligence)
 - 1980er: [Expertensysteme](https://www.computerhistory.org/timeline/ai-robotics/)
 - 1986: [Backpropagation](https://www.nature.com/articles/323533a0)
@@ -53,15 +53,15 @@ Weitere historische Quellen sind in der Projekt-Recherche dokumentiert. Original
 - 1986: [Rumelhart/Hinton/Williams, Originalscan](https://www.cs.toronto.edu/~hinton/absps/naturebp.pdf). Wichtiger Beitrag, keine Behauptung der erstmaligen Erfindung aller Vorläufer.
 - 2020: [CASP14-Mitteilung vom November 2020](https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/); die oben verlinkte Fachpublikation zu AlphaFold 2 erschien 2021.
 - Lernbalken zeigen einen erfundenen möglichen Einfluss, keine Messung und keine berechnete Erfolgswahrscheinlichkeit. Einzelne Testbilder dienen nur der Illustration; Leistungsprüfungen brauchen viele zurückgehaltene Beispiele.
-- NIST-Gruppenunterschiede sind als Befund der Studie von 2019 datiert; keine aktuellen Fehlerquoten einzelner Produkte werden behauptet.
-- Agenten- und Robotikbeispiele beziehen sich auf dokumentierte Vorstellungen von 2025, nicht auf eine Rangliste neuester Modelle. Herstellerangaben sind keine universellen Sicherheitsgarantien.
+- Die Aussage zu Gruppenunterschieden stützt sich auf die oben verlinkte NIST-Studie von 2019.
+- Die Beispiele für Agenten und Robotikmodelle auf dem Zukunftsblatt beziehen sich auf dokumentierte Vorstellungen von 2025. Das eigene Roboterblatt behandelt auch den BMW-Test von 2024.
 - Die Tutorstudie untersucht einen bestimmten Hochschulkurs; sie belegt weder allgemeine Überlegenheit jedes Chatbots noch dauerhaften Lernerfolg in Klassen 9–12.
 - Eigene Alltagsszenarien bleiben hypothetisch. Online-Übertragung, Veröffentlichung und Trainingsnutzung sind unterschiedliche Vorgänge.
 - Wasserbedarf kann Kühlung, Stromerzeugung und Hardwareherstellung umfassen; die IEA-Zahlen für Rechenzentren dürfen nicht pauschal allein KI zugeschrieben werden. Keine Verbrauchszahl pro Anfrage verwendet.
 
 ## Vier zusätzliche Themenblätter (25.11.2026)
 
-Die folgenden Quellen wurden am 25.11.2026 geprüft. Plakat- und Webtexte verwenden denselben Wortlaut aus `erweiterung-inhalte.json`. Das Mondzitat ist ein fiktives Lehrbeispiel. Die Haushaltsrobotik wird als bedingtes Szenario dargestellt.
+Die folgenden Quellen wurden am 25.11.2026 geprüft. Plakat und Web fassen dieselben fachlichen Aussagen zusammen. Bildunterschriften und Merksätze können sich je nach Fassung unterscheiden. Das Mondzitat ist ein fiktives Lehrbeispiel. Die Haushaltsrobotik wird als bedingtes Szenario dargestellt.
 
 ### Halluzinationen
 
@@ -71,7 +71,7 @@ Die folgenden Quellen wurden am 25.11.2026 geprüft. Plakat- und Webtexte verwen
 ### Deepfakes
 
 - KI kann Medien synthetisch erzeugen oder verändern, etwa Gesichter und Stimmen imitieren. Das NIST unterscheidet Risiken wie Identitätstäuschung, Betrug und Schädigung. Visuelle Auffälligkeiten allein liefern keinen zuverlässigen Echtheitsnachweis. Die Herkunft und unabhängige Bestätigungen sind redaktionelle Prüfschritte. [Fraunhofer SIT / BSI, SecMedID](https://www.sit.fraunhofer.de/forschung/projects/secmedid), [NIST, Reducing Risks Posed by Synthetic Content (2024)](https://doi.org/10.6028/NIST.AI.100-4)
-- Ein Rückruf über einen bekannten, separaten Kontaktweg prüft einen verdächtigen Anruf unabhängig von der wahrgenommenen Stimme. [BSI, So erkennt ihr KI-Stimmen (2026)](https://www.youtube.com/watch?v=1we1b5EE348)
+- Ein Rückruf über einen bekannten, separaten Kontaktweg prüft einen verdächtigen Anruf unabhängig von der wahrgenommenen Stimme. [FTC, Rückruf bei nachgeahmten Stimmen](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes)
 
 ### Roboter
 
