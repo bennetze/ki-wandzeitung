@@ -58,3 +58,33 @@ Weitere historische Quellen sind in der Projekt-Recherche dokumentiert. Original
 - Die Tutorstudie untersucht einen bestimmten Hochschulkurs; sie belegt weder allgemeine Überlegenheit jedes Chatbots noch dauerhaften Lernerfolg in Klassen 9–12.
 - Eigene Alltagsszenarien bleiben hypothetisch. Online-Übertragung, Veröffentlichung und Trainingsnutzung sind unterschiedliche Vorgänge.
 - Wasserbedarf kann Kühlung, Stromerzeugung und Hardwareherstellung umfassen; die IEA-Zahlen für Rechenzentren dürfen nicht pauschal allein KI zugeschrieben werden. Keine Verbrauchszahl pro Anfrage verwendet.
+
+## Vier zusätzliche Themenblätter (25.11.2026)
+
+Die folgenden Quellen wurden am 25.11.2026 geprüft. Plakat- und Webtexte verwenden denselben Wortlaut aus `erweiterung-inhalte.json`. Das Mondzitat ist ein fiktives Lehrbeispiel. Die Haushaltsrobotik wird als bedingtes Szenario dargestellt.
+
+### Halluzinationen
+
+- Das NIST-Profil beschreibt, wie generative KI falsche Informationen überzeugend ausgeben kann, einschließlich scheinbarer Belege. Die drei Prüfschritte sind eine redaktionelle Anleitung am fiktiven Beispiel. [NIST, Generative Artificial Intelligence Profile, § 2.2 (2024)](https://doi.org/10.6028/NIST.AI.600-1)
+- Der mittlere Sonnentag auf dem Mond dauert ungefähr 29,5 Erdtage. Die Angabe bezieht sich auf den Abstand von Sonnenaufgang zu Sonnenaufgang, nicht allein auf die helle Tageshälfte. [NASA, LADEE Press Kit, „Moon Facts“ (2013)](https://science.nasa.gov/wp-content/uploads/2023/05/ladee-press-kit-08292013.pdf)
+
+### Deepfakes
+
+- KI kann Medien synthetisch erzeugen oder verändern, etwa Gesichter und Stimmen imitieren. Das NIST unterscheidet Risiken wie Identitätstäuschung, Betrug und Schädigung. Visuelle Auffälligkeiten allein liefern keinen zuverlässigen Echtheitsnachweis. Die Herkunft und unabhängige Bestätigungen sind redaktionelle Prüfschritte. [Fraunhofer SIT / BSI, SecMedID](https://www.sit.fraunhofer.de/forschung/projects/secmedid), [NIST, Reducing Risks Posed by Synthetic Content (2024)](https://doi.org/10.6028/NIST.AI.100-4)
+- Ein Rückruf über einen bekannten, separaten Kontaktweg prüft einen verdächtigen Anruf unabhängig von der wahrgenommenen Stimme. [BSI, So erkennt ihr KI-Stimmen (2026)](https://www.youtube.com/watch?v=1we1b5EE348)
+
+### Roboter
+
+- Der Saugroboter ist ein Beispiel für eine heute verfügbare, auf eine Aufgabe spezialisierte Bauform. Die Herstellerquelle dient als Beleg für den Einsatzbereich, ohne Übernahme von Leistungsversprechen. [iRobot, Roomba 675](https://www.irobot.com/en_US/roomba-vacuuming/robot-vacuum-irobot-roomba-675/R675020.html)
+- BMW dokumentiert den Versuch von 2024 mit Figure 02 in Spartanburg und das Einlegen von Blechen in Vorrichtungen. Die Meldung stammt vom beteiligten Unternehmen. Der Haushaltseinsatz ist als Möglichkeit mit Sicherheitsbedingungen formuliert. [BMW Group, Successful test of humanoid robots at BMW Group Plant Spartanburg (2024)](https://newsroom.bmwgroup.com/americas/successful-test-of-humanoid-robots-at-bmw-group-plant-spartanburg), [Google DeepMind, RT-2 (2023)](https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/)
+
+### Auswirkungen
+
+- Umwelt: Rechenzentren benötigen Strom. Die mit der Stromproduktion verbundenen Emissionen hängen unter anderem vom Strommix ab. Das Blatt verwendet keine pauschale Pro-Anfrage-Zahl. [IEA, Energy and AI (2025)](https://www.iea.org/reports/energy-and-ai)
+- Politik: Generative KI senkt Hürden für manipulative Inhalte in öffentlichen Debatten. Das Blatt unterscheidet Herstellbarkeit und Verbreitung von einer tatsächlichen Überzeugungswirkung. [OECD, Facts not Fakes (2024)](https://doi.org/10.1787/d909ff7a-en)
+- Wirtschaft: Der ILO-Index untersucht potenzielle Betroffenheit von Tätigkeiten. Das Blatt leitet daraus keine festen Arbeitsplatzverluste ab. [ILO, Generative AI and Jobs, Working Paper 140 (2025)](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure)
+- Gesellschaft: Untertitel machen gesprochene Inhalte für weitere Menschen zugänglich. Automatisch erzeugte Untertitel können Fehler enthalten und müssen für verlässliche Barrierefreiheit geprüft und korrigiert werden. [W3C WAI, Captions/Subtitles](https://www.w3.org/WAI/media/av/captions/)
+
+### Foto auf dem Roboterblatt
+
+- Valkyrie (R5), NASA / Bill Stafford, James Blair, Regan Geeseman, 12.12.2013. In der Webfassung proportional verkleinert und als WebP gespeichert. [Original und Bildnachweis](https://commons.wikimedia.org/wiki/File:Valkyrie-robot-3.jpg), [NASA-Nutzungsrichtlinien](https://www.nasa.gov/nasa-brand-center/images-and-media/)
