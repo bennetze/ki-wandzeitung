@@ -283,3 +283,35 @@ summary{display:flex;align-items:center;justify-content:space-between;gap:20px;l
 @media print {
   .extension-point, .extension-example, .extension-robot-figure { break-inside: avoid; }
 }
+
+/* Return paths and controls for the topic pages. */
+.brand:hover,
+.site-footer a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.site-footer {
+  align-items: center;
+  font-size: 13px;
+}
+
+.site-footer a {
+  min-height: 44px;
+}
+
+.site-footer .to-top {
+  margin-inline-start: auto;
+}
+
+@media (max-width: 600px) {
+  .site-footer a:first-child {
+    max-width: none;
+  }
+}

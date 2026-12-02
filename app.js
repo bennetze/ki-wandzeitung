@@ -21,6 +21,15 @@ if (header && toggle && navigation) {
       toggle.focus();
     }
   });
+  header.addEventListener('focusout', event => {
+    if (!header.contains(event.relatedTarget)) closeMenu();
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!header.contains(event.target) && toggle.getAttribute('aria-expanded') === 'true') {
+      if (navigation.contains(document.activeElement)) toggle.focus({ preventScroll: true });
+      closeMenu();
+    }
+  });
   navigation.addEventListener('click', event => {
     if (event.target.closest('a')) closeMenu();
   });
