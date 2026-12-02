@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#FFFFFF">
-    <meta name="description" content="Acht Themen der KI-Wandzeitung zum Nachlesen und Vertiefen.">
-    <title>KI-Wandzeitung · Themenübersicht</title>
+    <meta name="description" content="Acht Themen rund um künstliche Intelligenz.">
+    <title>Künstliche Intelligenz · Themenübersicht</title>
     <link rel="canonical" href="https://bennetze.github.io/ki-wandzeitung/index.html">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
@@ -17,13 +17,13 @@
 
       .hub-heading { margin-bottom: clamp(20px, 3.2vw, 40px); }
       .hub-heading h1 {
-        display: flex;
-        flex-wrap: wrap;
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
         align-items: center;
-        gap: 6px clamp(12px, 2.8vw, 30px);
-        font: 400 clamp(38px, 6vw, 78px)/1.04 'Instrument Serif', serif;
+        gap: clamp(12px, 2.8vw, 30px);
+        font: 400 clamp(27px, 5vw, 62px)/1.04 'Instrument Serif', serif;
         letter-spacing: -.025em;
-        text-wrap: initial;
+        text-wrap: balance;
       }
       .hub-mark {
         display: grid;
@@ -36,14 +36,6 @@
         letter-spacing: -.07em;
         padding-right: .07em;
       }
-      .hub-title { display: grid; gap: 5px; }
-      .hub-title-full {
-        color: var(--secondary);
-        font: 500 clamp(16px, 2.2vw, 26px)/1.25 Inter, sans-serif;
-        letter-spacing: 0;
-      }
-      .hub-heading p { color: var(--secondary); margin-top: 14px; }
-
       .bento {
         display: grid;
         grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -122,14 +114,10 @@
       <header class="hub-heading">
         <h1>
           <span class="hub-mark" aria-hidden="true">KI</span>
-          <span class="hub-title">
-            Wandzeitung
-            <span class="hub-title-full">Künstliche Intelligenz</span>
-          </span>
+          <span>Künstliche Intelligenz</span>
         </h1>
-        <p>Wähle ein Thema zum Nachlesen und Vertiefen.</p>
       </header>
-      <nav aria-label="Themen der KI-Wandzeitung">
+      <nav aria-label="Themenübersicht">
         <ul class="bento" role="list">
         <li class="bento-item bento-wide">
           <a class="bento-link blue" href="geschichte.html">
