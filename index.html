@@ -36,6 +36,12 @@
         letter-spacing: -.07em;
         padding-right: .07em;
       }
+      .hub-title { display: grid; gap: 5px; }
+      .hub-title-full {
+        color: var(--secondary);
+        font: 500 clamp(16px, 2.2vw, 26px)/1.25 Inter, sans-serif;
+        letter-spacing: 0;
+      }
       .hub-heading p { color: var(--secondary); margin-top: 14px; }
 
       .bento {
@@ -114,7 +120,13 @@
   <body>
     <main class="hub">
       <header class="hub-heading">
-        <h1><span class="hub-mark">KI</span> Wandzeitung</h1>
+        <h1>
+          <span class="hub-mark" aria-hidden="true">KI</span>
+          <span class="hub-title">
+            Wandzeitung
+            <span class="hub-title-full">Künstliche Intelligenz</span>
+          </span>
+        </h1>
         <p>Wähle ein Thema zum Nachlesen und Vertiefen.</p>
       </header>
       <nav aria-label="Themen der KI-Wandzeitung">
